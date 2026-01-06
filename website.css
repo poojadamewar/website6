@@ -1,0 +1,734 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.social_box{
+    height: 50px;
+    width: 100%;
+    background-color: #0d2d3e;
+}
+.schedule{
+    height: 50px;
+    width: 35%;
+    /* background-color: aqua; */
+    padding-top: 15px;
+    padding-left: 60px;
+    box-sizing: border-box;
+    color: white;
+    float: left;
+}
+.schedule i{
+    float: left;
+
+}
+.social_box1{
+    height: 100%;
+    width: 35%;
+    float: right;
+    /* background-color: red; */
+}
+.media_icon{
+    height: 100%;
+    width: 40px;
+    /* background-color: yellow; */
+    float: left;
+    margin-left: 30px;
+    text-align: center;
+    padding-top: 15px;
+    box-sizing: border-box;
+    color: white;
+}
+.navabar_box{
+    height: 100px;
+    width: 100%;
+    /* background-color: red; */
+}
+
+.logo_box{
+    height: 100%;
+    width: 30%;
+text-align: center;
+padding-top: 35px;
+box-sizing: border-box;
+float: left;
+}
+.pages{
+    width: 50%;
+    height: 100%;
+    float: right;
+    /* background-color: black; */
+}
+.page1{
+    width: 15%;
+    height: 100%;
+    text-align: center;
+    padding-top: 35px;
+    box-sizing: border-box;
+    float: left;
+    /* background-color: green; */
+}
+.bussiness{
+    height: 600px;
+    width: 100%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/hero/h1_hero.jpg);
+    background-position: 100% 100%;
+    background-size: 100% 100%;
+}
+.services{
+    height: 100%;
+    width: 100%;
+    /* background-color: orange; */
+}
+.left{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black; 
+    position: absolute;
+    top: 350px;
+}
+.box1{
+      height: 100%;
+    width: 50%;
+    /* background-color: #0d2d3e; */
+    float: left;
+}
+.right{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    position: relative;
+    float: left;
+left: 43%;
+top: 200px;
+float: left;
+}
+.box2{
+    color: orange;
+    font-size: 24px;
+    margin-left: 180px;
+    margin-top: 150px;
+}
+.box1 h1{
+    font-size: 70px;
+    color: black;
+    margin-left: 150px;
+}
+.box1 p{
+    margin-left: 150px;
+}
+.t{
+    font-size: 49px;
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 30px;
+}
+.m{
+    margin-top: 90px;
+    margin-left: 190px;
+    background-color: red;
+    height: 40px;
+    width: 150px;
+    font-size: larger;
+    color: white;
+}
+.box3{
+    color: orange;
+    font-size: 24px;
+    margin-left: 180px;
+    margin-top: 150px;
+}
+.box4{
+    background-color:#f7f7f7; 
+    height: 700px;
+    width: 100%;
+}
+.box4 h1{
+    font-size: 50px;
+    color: black;
+    margin-left: 150px;
+}
+.box5{
+    height: 400px;
+    width: 25%;
+    background-color:white;
+    margin-left: 150px;
+    margin-top: 30px;
+    float: left;
+}
+.box5 h1{
+    font-size: 30px;
+    margin-top: 150px;
+    margin-left: 100px;
+
+}
+.box5 p{
+    margin-top: 40px;
+    margin-left: 20px;
+    text-align: center;
+    font-size: medium;
+}
+.box6{
+    height: 400px;
+    width: 25%;
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 30px;
+    float: left;
+}
+.box6 h1{
+    font-size: 30px;
+    margin-top: 150px;
+    margin-left: 100px;
+
+}
+.box6 p{
+    margin-top: 40px;
+    margin-left: 20px;
+    text-align: center;
+    font-size: medium;
+}
+
+
+.box7{
+    height: 400px;
+    width: 25%;
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 30px;
+    float: left;
+}
+.box7 h1{
+    font-size: 30px;
+    margin-top: 150px;
+    margin-left: 100px;
+    }
+.box7 p{
+    margin-top: 40px;
+    margin-left: 20px;
+    text-align: center;
+    font-size: medium;
+}
+.box8{
+background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/section_bg02.jpg);
+background-position: 100% 100%;
+background-size: 100% 100%;
+height: 800px;
+width: 100%;
+
+}
+.box9{
+   
+    padding-top: 100px;
+    padding-left: 150px;
+    padding-bottom: 40px;
+    float: left;
+}
+.box10 h3{
+ float: left;
+ margin-top:  200px;
+ margin-left: 150px;
+ color: white;
+ font-size: large;
+ text-align: center;
+}
+.box10 h1{
+ float: left;
+ margin-top:  10px;
+ margin-left: 100px;
+ color: white;
+ font-size: 50PX;
+ text-align: center;
+}
+.box10 p{
+ float: left;
+margin-left: 60px;
+margin-top: 40px;
+ color: white;
+ font-size: 20PX;
+ 
+}
+.m1{
+    margin-top: 190px;
+    margin-left: 60px;
+    background-color: red;
+    height: 40px;
+    width: 150px;
+    font-size: larger;
+    color: white;
+}
+.box11{
+    height: 1200px;
+    width: 100%;
+    background-color: #f7f7f7;
+    color: red;
+}
+.box12 {
+    margin-left: 300px;
+}
+.box12 h1{
+    margin-top: 25px;
+    color: black;
+    font-size: 50px;
+}
+.box12 h3{
+    margin-top: 50px;
+    color:red;
+    font-size: 25px;
+}
+.box13{
+    height: 400px;
+    width: 45%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/services1.png);
+    float: left;
+    background-size: 100% 100%;
+    margin-bottom: 100px;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.box14{
+   height: 400px;
+    width: 45%; 
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/services2.png);
+    float: left;
+    margin-left: 100px;
+background-size: 100% 100%;
+margin-bottom: 100px;
+margin-top: 20px;
+}
+.service{
+    height: 30%;
+    width: 70%;
+    background-color: white;
+    position: relative;
+    top: 85%;
+}
+.box15{
+   height: 400px;
+    width: 45%; 
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/services3.png);
+    float: left;
+background-size: 100% 100%;
+margin-bottom: 100px;
+margin-top: 20px;
+}
+.box16{
+   height: 400px;
+    width: 45%; 
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/services4.png);
+    float: left;
+    margin-left: 100px;
+background-size: 100% 100%;
+margin-bottom: 100px;
+margin-top: 20px;
+}
+.service p{
+    color: black;
+    font-size: 30px;
+    margin-top: 10px;
+}
+.box41{
+    width: 100%;
+    height: 700px;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/section_bg04.jpg);
+}
+.z{
+    color: orange;
+    margin-left: 50%;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 120px;
+}
+.box17 p{
+    color: white;
+    font-size: 25px;
+    margin-left:18% ;
+    margin-top: 20px;
+    text-align: center;
+}
+.box18{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+
+    margin-top: 90px;
+    margin-left: 50%;
+    float: left;
+    background-color: white;
+}
+.box19 h1{
+    margin-left: 30px;
+    text-align: center;
+    color: orange;
+    font-size: 25px;
+    margin-top:120px ;
+    float: left;
+    
+}
+.box19 h2{
+margin-left: 30px;
+    text-align: center;
+    color: orange;
+    font-size: 25px;
+    margin-top:140px ;
+    position: relative;
+    }
+.box20{
+    height: 150px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    top: 330px;
+
+    box-sizing: border-box;
+    float: left;
+}
+.box21{
+    height: 150px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    top: 330px;
+    left: 100px;
+    box-sizing: border-box;
+    float: left;
+    margin-left: 30px;
+}
+
+
+.stat-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    flex: 1;
+margin:0,10px;
+    cursor: pointer;
+    height: 150px;
+    width: 200px;
+    float: left;
+    position: relative;
+    bottom: 90px;
+    left: 100px;
+margin-left: 50px;
+float: left;
+}
+
+.stat-card:hover {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.stat-card .number {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+.stat-card .label {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Styling for the active/highlighted card */
+.stat-card.active {
+    background-color: #ff6347; /* Tomato color for highlight */
+    color: white;
+    height: 150px;
+    width: 200px;
+    float: left;
+    margin-left: 40px;
+    
+}
+
+.stat-card.active .number,
+.stat-card.active .label {
+    color: white;
+}
+.box21{
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    float: left;
+}
+.box22{
+    height: 1100px;
+    width: 100%;
+    background-color: #f7f7f7;
+    margin-top: 250px;
+}
+.box23 h3{
+position: relative;
+top: 100px;
+left: 50px;
+margin-left: 50px;
+font-size: larger;
+color: #ff6347;
+}
+.box23 h1{
+    position: relative;
+    top: 100px;
+    left: 50px;
+margin-top:30px ;
+    font-size: 50px;
+    color: black;
+    margin-bottom: 50px;
+}
+.box25{
+    margin-top: 200px;
+    margin-left: 80px; 
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/team2.png);
+    height: 450px;
+    width: 25%;
+    float: left;
+}
+.box24{
+    margin-top: 200px;
+    margin-left: 80px;
+    height: 450px;
+    width: 25%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/team1.png);
+    float: left;
+}
+.box26{
+    margin-top: 200px;
+    margin-left: 80px;
+    float: left;
+background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/team3.png);
+height: 450px;
+width: 25%;
+float: left;
+}
+.box27{
+    height: 100px;
+    width: 100%;
+    background-color: white;
+    position: relative;
+top: 400px;
+}
+.box27 h1{
+    margin-left: 20px;
+}
+.box27 h3{
+    color: #ff6347;
+    margin-left: 20px;
+}
+.box28{
+    height: 300px;
+    width: 100%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/section_bg03.jpg);
+}
+.box28 h1{
+    color: white;
+    font-size: 50px;
+    padding-top: 100px;
+    margin-left: 150px;
+    float: left;
+}
+.r{
+    height: 50px;
+    width: 150px;
+    background-color: black;
+    margin-left: 75%;
+float: left;
+    color: white;
+    font-size: larger;
+    
+}
+.box29{
+    height: 1400px;
+    width: 100%;
+    background-color: #f7f7f7;
+}
+.box30{
+    height: 400px;
+    width: 40%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/home_blog1.png);
+margin-top: 200px;
+    margin-left: 150px;
+    float: left;
+}
+.box31{
+    height: 400px;
+    width: 40%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/home_blog2.png);
+    margin-top: 200px;
+    margin-left: 10px;
+    float: left;
+}
+.box32{
+    height: 50px;
+    width: 60%;
+    background-color:gray;
+    position: relative;
+top: 350px;
+color: gainsboro;
+}
+.box32 h1{
+    padding-top: 15px;
+    text-align: center;
+    font-size: medium;
+}
+.box33{
+    height: 300px;
+    width: 100%;
+    background-color:white;
+    position: relative;
+top: 350px;
+}
+.box33 h1{
+    margin-left: 20px;
+    font-size: 50px;
+}
+.box33 p{
+    margin-top: 20px;
+    color: #666;
+    font-size: 25px;
+    text-align: center;
+}
+.box33 h3{
+    margin-top: 30px;
+    color: #ff6347;
+    margin-left: 50px;
+}
+.box34{
+    margin-top: 450px;
+    margin-left: 80px;
+    float: left;
+}
+.box35{
+    height: 600px;
+    width: 100%;
+    background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/footer_bg.jpg);
+    background-size: 100% 100%;
+    padding: 100px;
+    box-sizing: border-box;
+}
+.box36 {
+    height: 90%;
+    width: 100%;
+    border-bottom: 2px solid white;
+}
+.contact{
+    height: 100%;
+    width: 20%;
+    /* background-color: #f7f7f7; */
+    float: left;
+    margin-left: 15px;
+}
+.contact h1{
+    margin-left: 30px;
+    font-size: 35px;
+    color: white;
+}
+.contact p{
+    margin-left: 30px;
+    font-size: large;
+    color: white;
+}
+.contact h2{
+    margin-left: 30px;
+    font-size: larger;
+    color: white;
+}
+.location{
+    height: 100%;
+    width: 20%;
+    /* background-color: #f7f7f7; */
+    float: left;
+    margin-left: 15px;
+}
+.location h1{
+    margin-left: 30px;
+    font-size: 35px;
+    color: white;
+}
+.location h2{
+    margin-left: 40px;
+    font-size:25px;
+    color: white;
+    margin-top: 30px;
+    
+
+}
+.explore{
+    height: 100%;
+    width: 20%;
+    /* background-color: #f7f7f7; */
+    float: left;
+    margin-left: 15px;
+}
+.explore h1{
+    margin-left: 30px;
+    font-size: 35px;
+    color: white;
+}
+.explore h2{
+    margin-left: 40px;
+    font-size:25px;
+    color: white;
+    margin-top: 30px;
+    
+
+}
+.location1{
+    height: 100%;
+    width: 30%;
+    /* background-color: #f7f7f7; */
+    float: left;
+    margin-left: 15px;
+}
+.location1 h1{
+    margin-left: 30px;
+    font-size: 35px;
+    color: white;
+}
+.location1 p{
+    margin-left: 30px;
+    font-size: 25px;
+    color: white;
+    margin-top: 30px;
+}
+.a{
+background-color: black;
+    height: 40px;
+    width: 150px;
+    font-size: larger;
+    color: white;
+    border: black;
+}
+.b{
+    height: 40px;
+    width: 150px;
+    font-size: larger;
+    background-color: black;
+    color: white;
+    border: black;
+}
+
+.copy{
+    height: 100px;
+    width: 100%;
+    /* background-color: orange; */
+    float: left;
+}
+.copy p{
+    margin-left: 20px;
+    margin-top: 30px;
+    color: white;
+    font-size: 25px;
+    float: left;
+}
+.media_i{
+    height: 100%;
+    width: 40px;
+    /* background-color: yellow; */
+    float: left;
+    margin-left: 10px;
+    text-align: center;
+    margin-top: 50px;
+    box-sizing: border-box;
+    color: white;
+    
+}
+
